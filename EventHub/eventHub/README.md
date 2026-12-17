@@ -90,13 +90,17 @@ Reserve seats: `POST /api/reservations/`
 
 ## Postman screenshots
 
+### Create event (201 Created)
+
+![Create event](screenshots/201_created.png)
+
 ### Successful reservation (201 Created)
 
 ![Successful reservation](screenshots/reservation_201.png)
 
 ### Overbooking failure (400 Bad Request)
 
-![Overbooking failure](screenshots/overbooking_400.png)
+![Overbooking failure](screenshots/reservation_400.png)
 
 ### Successful cancellation
 
